@@ -5,22 +5,30 @@ import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
   base: "/adventurers-log/",
+
   plugins: [
     react(),
+
     VitePWA({
       registerType: "autoUpdate",
+
       includeAssets: ["favicon.svg"],
+
       manifest: {
         name: "Adventurer's Log",
         short_name: "Adventurer",
         description: "Ton journal d'aventure personnel",
+
         lang: "fr-FR",
         theme_color: "#382419",
         background_color: "#ead7ad",
+
         display: "standalone",
         orientation: "any",
+
         start_url: "./",
         scope: "./",
+
         icons: [
           {
             src: "./pwa-192.png",
@@ -40,9 +48,13 @@ export default defineConfig({
           }
         ]
       },
+
       workbox: {
         navigateFallback: "index.html",
-        globPatterns: ["**/*.{js,css,html,svg,png,ico,webmanifest}"]
+
+        globPatterns: [
+          "**/*.{js,css,html,svg,png,ico,webmanifest}"
+        ]
       }
     })
   ]
