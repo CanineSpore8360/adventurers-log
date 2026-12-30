@@ -109,8 +109,8 @@ export default function Settings() {
 
       <Card title="Sauvegarde">
         <p>
-          Tes données sont conservées dans le navigateur
-          de cet appareil.
+          Tes données sont conservées uniquement dans le navigateur de cet appareil.
+          Elles ne sont pas synchronisées avec tes autres appareils.
         </p>
 
         <div className="button-row">
@@ -154,7 +154,7 @@ export default function Settings() {
       <Card title="À propos">
         <p>Adventurer's Log · Version 1.0.0</p>
         <p>
-          Application locale en cours de développement.
+          Application personnelle · Données locales à cet appareil.
         </p>
       </Card>
     </>

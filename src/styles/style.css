@@ -1,7 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
-
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   color: #332116;
   background: #382419;
@@ -86,7 +84,7 @@ a {
 .topbar h1 {
   margin: 0;
 
-  font: 700 22px "Playfair Display", serif;
+  font: 700 22px Georgia, "Times New Roman", serif;
 }
 
 /* NAVIGATION */
@@ -179,7 +177,7 @@ a {
   margin: 0;
 
   font: 700 clamp(25px, 4vw, 34px)
-    "Playfair Display", serif;
+    Georgia, "Times New Roman", serif;
 }
 
 /* HERO */
@@ -209,7 +207,7 @@ a {
   margin: 7px 0;
 
   font: 700 clamp(25px, 4vw, 38px)
-    "Playfair Display", serif;
+    Georgia, "Times New Roman", serif;
 }
 
 .hero-panel p:not(.eyebrow) {
@@ -248,7 +246,7 @@ a {
 .panel-title {
   margin: 0 0 16px;
 
-  font: 700 19px "Playfair Display", serif;
+  font: 700 19px Georgia, "Times New Roman", serif;
 }
 
 .stats-grid {
@@ -265,7 +263,7 @@ a {
 .metric {
   margin: 3px 0 9px;
 
-  font: 700 25px "Playfair Display", serif;
+  font: 700 25px Georgia, "Times New Roman", serif;
 }
 
 /* BOUTONS */
@@ -611,7 +609,7 @@ a {
 .calendar-toolbar h3 {
   margin: 0;
   text-transform: capitalize;
-  font-family: "Playfair Display", serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 20px;
 }
 
@@ -786,7 +784,7 @@ a {
 }
 
 .skill-graph-node strong {
-  font-family: "Playfair Display", serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 14px;
 }
 
@@ -893,7 +891,7 @@ a {
   margin: 0 0 8px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--line);
-  font-family: "Playfair Display", serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 @media (max-width: 760px) {
@@ -1051,24 +1049,24 @@ a {
 .contact-avatar-large { flex-basis:88px; width:88px; height:88px; border-radius:25px; font-size:43px; }
 .contact-avatar img { width:100%; height:100%; object-fit:cover; }
 .character-profile-copy { flex:1; min-width:180px; }
-.character-profile-copy h3 { margin:2px 0 3px; font:700 25px "Playfair Display",serif; }
+.character-profile-copy h3 { margin:2px 0 3px; font:700 25px Georgia,"Times New Roman",serif; }
 .character-profile-copy p:not(.eyebrow) { margin:0; color:var(--muted); font-size:13px; }
 .character-progress { max-width:290px; margin-top:10px; }
 .character-stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:20px; }
 .character-stats > div { display:flex; flex-direction:column; gap:5px; padding:15px 17px; border:1px solid var(--line); border-radius:13px; background:rgba(255,255,255,.24); }
 .character-stats span { color:var(--muted); font-size:12px; }
-.character-stats strong { font:700 22px "Playfair Display",serif; }
+.character-stats strong { font:700 22px Georgia,"Times New Roman",serif; }
 .character-edit-form { margin-top:20px; }
 .character-message { margin:12px 0 0; color:var(--muted); font-size:13px; }
 .contact-form { margin-top:17px; padding:17px; border:1px solid var(--line); border-radius:15px; background:rgba(255,255,255,.22); }
 .contact-form-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:13px; }
-.contact-form-heading h3 { margin:0; font:700 17px "Playfair Display",serif; }
+.contact-form-heading h3 { margin:0; font:700 17px Georgia,"Times New Roman",serif; }
 .contact-form-heading span { color:var(--muted); font-size:11px; }
 .contacts-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:13px; margin-top:18px; }
 .contact-card { min-width:0; padding:16px; border:1px solid var(--line); border-radius:15px; background:linear-gradient(145deg,rgba(255,255,255,.48),rgba(255,255,255,.17)); }
 .contact-card-top { display:flex; align-items:center; gap:12px; }
 .contact-identity { flex:1; min-width:0; }
-.contact-identity h3 { margin:0 0 3px; overflow-wrap:anywhere; font:700 18px "Playfair Display",serif; }
+.contact-identity h3 { margin:0 0 3px; overflow-wrap:anywhere; font:700 18px Georgia,"Times New Roman",serif; }
 .contact-identity span { color:var(--muted); font-size:12px; }
 .contact-affinity { margin-top:18px; }
 .contact-affinity > div:first-child { display:flex; justify-content:space-between; gap:10px; margin-bottom:8px; font-size:12px; }

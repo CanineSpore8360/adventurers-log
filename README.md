@@ -34,3 +34,7 @@ npm run build
 ## Prévisualisation
 
 npm run preview
+
+## Mise en production et installation mobile
+
+Consulter [docs/MISE-EN-PRODUCTION.md](docs/MISE-EN-PRODUCTION.md) pour le déploiement HTTPS, l’installation PWA, le mode hors connexion et les limites de stockage local.
